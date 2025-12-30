@@ -1,1 +1,1 @@
-This is a Sample file to store some information about git.
+This is a Sample file to store some information about git."This can have information"
